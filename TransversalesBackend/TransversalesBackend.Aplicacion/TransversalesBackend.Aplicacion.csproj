@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TransversalesBackend.Common\TransversalesBackend.Common.csproj" />
+    <ProjectReference Include="..\TransversalesBackend.Domain\TransversalesBackend.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
